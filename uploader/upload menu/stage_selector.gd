@@ -483,6 +483,7 @@ func make_object(root: BaseRoot, image: Image) -> ObjectMeta:
 
 func get_object_info(uuid: UUID, object_type: BaseRoot.ObjectType) -> ObjectMeta:
 	if !uuid:
+		push_error("tried to get info for object with no uuid")
 		return null
 
 	var object_type_string: String = "UNNAMED"
@@ -519,10 +520,12 @@ func get_object_info(uuid: UUID, object_type: BaseRoot.ObjectType) -> ObjectMeta
 	var values: Dictionary[String, Variant] = result[4]
 
 	if !result[0]:
+		if result[1] != 404:
+			push_error("error while getting object info from server")
 		return null
 
 	if !UUID.from_String(values["creator"]).equals(await account_handler.get_uuid()):
-		print("tried to upload object we are not owner of, no error handling here yet")
+		push_error("tried to upload object we are not owner of, no error handling here yet")
 		return null
 
 	var object: ObjectMeta = ObjectMeta.new()

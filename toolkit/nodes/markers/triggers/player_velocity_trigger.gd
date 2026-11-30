@@ -3,6 +3,8 @@ extends CCKTrigger
 ## Emits an event whenever the player's velocity changes, pushes a single parameter
 ## containing the new velocity. This node will be removed in the future for a more
 ## flexible [i]PlayerValuesTrigger[/i].
+## [br]
+## The player moves forward in the +y direction for this node.
 class_name PlayerVelocityTrigger
 
 
