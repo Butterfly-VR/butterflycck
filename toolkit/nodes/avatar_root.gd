@@ -1,6 +1,6 @@
 @tool
 extends BaseRoot
-## Root node for avatars.
+## Root node for avatars. (see [BaseRoot])
 ##
 ## An avatar should generally contain an [IKController] marker as well
 ## as an [AvatarColliderConfig] marker.

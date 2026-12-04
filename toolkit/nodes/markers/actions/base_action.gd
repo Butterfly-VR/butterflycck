@@ -2,15 +2,16 @@
 @tool
 extends CCKMarker
 ## Base class for all action nodes.
-##
-## An action node performs some action when it receives an event from a [CCKTrigger].
+## [br]
+## An action node modifies the scene or activates a behavior 
+## when it receives an event from a [CCKTrigger].
 ## For more info see the wiki at [url]https://github.com/Butterfly-VR/butterflycck/wiki[/url]
 class_name CCKAction
 
 ## If false, will ignore any events targeting it.
 @export var active: bool = true
 ## Specifies any additional parameters that will be added to events targeting this
-## action. These custom parameters always get pushed after all other parameters.
+## action. These custom parameters always get pushed behind all other parameters.
 @export var custom_parameters: Array[Variant]
 
 var action_id = UUID.new(true)

@@ -1,7 +1,8 @@
 @tool
 extends CCKTrigger
 ## Emits an event whenever the player lands after being in the air. This node will
-## be removed in the future for a more flexible [i]PlayerValuesTrigger[/i].
+## be depreciated and later removed in the future for a more flexible [i]PlayerValuesTrigger[/i].
+## (compatability will be preserved for objects uploaded with this node)
 class_name PlayerLandTrigger
 
 

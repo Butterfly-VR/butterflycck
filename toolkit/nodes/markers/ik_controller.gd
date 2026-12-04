@@ -12,33 +12,34 @@ extends CCKMarker
 class_name IKController
 
 ## The name of the bone in the parent [Skeleton3D] to use as the avatar's
-## head, used for head tracking and camera placement. Required.
+## head, used for head tracking and camera placement.
 @export_enum(" ") var head_bone: String
 ## The name of the bone in the parent [Skeleton3D] to use as the avatar's
-## left hand, used for hand tracking. Required.
+## left hand, used for hand tracking and for determining the avatar's facing direction.
+## Must be to the left of the avatar's head bone (does not need to be exact).
 @export_enum(" ") var left_hand_bone: String
 ## The name of the bone in the parent [Skeleton3D] to use as the avatar's
-## right hand, used for hand tracking. Required.
+## right hand, used for hand tracking and grabbing objects.
 @export_enum(" ") var right_hand_bone: String
 ## The name of the bone in the parent [Skeleton3D] to use as the avatar's
-## left foot, used for foot tracking (for example in VR). Required.
+## left foot, used for foot tracking (for example in VR) and leg IK.
 @export_enum(" ") var left_foot_bone: String
 ## The name of the bone in the parent [Skeleton3D] to use as the avatar's
-## right foot, used for foot tracking (for example in VR). Required.
+## right foot, used for foot tracking (for example in VR) and leg IK.
 @export_enum(" ") var right_foot_bone: String
 ## The name of the bone in the parent [Skeleton3D] to use as the avatar's
-## spine. Required.
+## spine.
 @export_enum(" ") var spine_bone: String
 ## The name of the bone in the parent [Skeleton3D] to use as the avatar's
-## hips. Required.
+## hips.
 @export_enum(" ") var hip_bone: String
 ## The name of the bone in the parent [Skeleton3D] to use as the avatar's
-## chest. Required.
+## chest.
 @export_enum(" ") var chest_bone: String
 
 ## Controls the position of the player's 'eyes' relative to the avatar's head.
 ## Should generally be placed between and slightly behind the avatar's eyes,
-## and should be a child of the same [Skeleton3D] as this marker. Required.
+## and should be a child of the same [Skeleton3D] as this marker.
 @export var eye_placement: Node3D
 
 
