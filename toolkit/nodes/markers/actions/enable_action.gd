@@ -7,7 +7,7 @@ class_name EnableAction
 ## Determines which property name is targeted by this action.
 enum TargetProperties {
 	## Targets the parent node's [code]enabled[/code] property.
-	Enable,
+	Enabled,
 	## Targets the parent node's [code]active[/code] property.
 	Active,
 }
@@ -41,7 +41,8 @@ func check_parent_properties() -> bool:
 	var properties: Array[Dictionary] = get_parent().get_property_list()
 
 	for property: Dictionary[String, Variant] in properties:
-		if property["name"] == "enabled" or property["name"] == "active":
+		if (property["name"] == "enabled" and target_property == TargetProperties.Enabled) \
+				or (property["name"] == "active" and target_property == TargetProperties.Active):
 			return true
 	return false
 
