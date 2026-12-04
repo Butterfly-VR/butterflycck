@@ -1,6 +1,6 @@
 @tool
 extends BaseRoot
-## The root node for a world.
+## The root node for a world. (see [BaseRoot])
 ##
 ## A world should usually contain at least one [Spawnpoint] marker.
 class_name WorldRoot

@@ -8,9 +8,9 @@ extends Node
 ## of this node and then create a single root node that is a child of that node.
 ## That root node should contain everything you want to upload.
 ## [br]
-## Scripts are not allowed on any uploaded objects.
+## GDScripts are not allowed on any uploaded objects. Use the [CCKMarker] nodes instead.
 ## [br][br]
-## Tip: An [UploadSkipMarker] can contain nodes in the object you
+## Tip: An [EditorOnlyMarker] can contain nodes in the object you
 ## don't want uploaded, and will silence warnings related to them.
 class_name BaseRoot
 
@@ -28,9 +28,9 @@ var blacklisted_types: Array = [
 ## UUID assigned to this object matches an existing uploaded object, that
 ## object's existing name is shown in the upload menu instead.
 @export var object_name: String
-## The UUID of the object, as text. A valid UUID entered here will be applied
-## automatically. If this is left empty or contains invalid text, you must
-## press the [b]assign UUID[/b] button to generate a new one.
+## The UUID of the object, as text. A valid UUID entered here will not be applied
+## automatically, you must also click the assign button. If this is empty or contains 
+## invalid text, pressing the [b]assign UUID[/b] button will generate a new random uuid.
 @export var _uuid: String
 
 ## Generates a new UUID if [member _uuid] is empty or invalid, or confirms

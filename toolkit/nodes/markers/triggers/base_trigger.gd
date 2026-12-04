@@ -3,7 +3,7 @@
 extends CCKMarker
 ## Base class for all trigger nodes.
 ##
-## A trigger node emits an event for any attached [CCKAction]s whenever a specified
+## A trigger node emits an event and activate any attached [CCKAction]s whenever a specified
 ## condition becomes true. For more info see the wiki at
 ## [url]https://github.com/Butterfly-VR/butterflycck/wiki[/url]
 class_name CCKTrigger

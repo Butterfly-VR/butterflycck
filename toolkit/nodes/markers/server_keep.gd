@@ -1,7 +1,7 @@
 @tool
 extends CCKMarker
 ## Stops visual assets (meshes, textures, etc) from being removed, from its parent and any children
-## of that parent, when this object is loaded on a gameserver.
+## of that parent, when this object is loaded on a gameserver. Useful in some niche cases.
 class_name RetainOnServer
 
 

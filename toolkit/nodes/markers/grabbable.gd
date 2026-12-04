@@ -6,15 +6,15 @@ extends CCKMarker
 ## [br]
 ## It can also optionally snap to the player's hand when grabbed.
 ## [br]
-## It can also add a highlight effect to a mesh when grabbed.
+## It can also add a highlight effect to a mesh when hovered over.
 class_name Grabbable
 
 ## Used to detect a player attempting to grab this object.
 ## Should be monitorable and in no collision layers other than layer 2.
 @export var hitbox: CollisionObject3D
 ## The maximum distance this can be grabbed from, calculated from the grabber's
-## origin to the point on the hitbox surface where the raycast collided.
-## If negative, there is no maximum distance.
+## origin (the player's hand or camera) to the point on the hitbox surface where 
+## the raycast collided. If negative, there is no maximum distance.
 @export var max_grab_distance: float = -1.0
 ## If this is not null, when grabbed, the grabbable will snap to the player's hand.
 ## This node is the position of the player's hand on the grabbable.

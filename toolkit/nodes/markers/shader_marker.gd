@@ -4,6 +4,8 @@ class_name ShaderMarker
 ## allows you to apply custom shaders. 
 ##
 ## Currently shader preprocessing is not allowed. Must be a child of the target node.
+## The target material must be set to some placeholder material when uploading
+## and not the ShaderMaterial.
 
 @export var shader:Shader
 @export_enum("None") var material_path:String

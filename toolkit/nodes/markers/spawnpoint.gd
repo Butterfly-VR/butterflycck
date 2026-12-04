@@ -9,6 +9,7 @@ class_name Spawnpoint
 ## Determines if this Spawnpoint is enabled. Players will spawn and respawn
 ## at an enabled [Spawnpoint]. Which one is chosen when multiple
 ## [Spawnpoint]s are enabled is currently unspecified.
+## In the future multiple spawnpoints will be allowed.
 @export var enabled: bool = true
 
 
