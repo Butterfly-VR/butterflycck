@@ -37,7 +37,7 @@ func setup(
 
 	creation_text.text = creation_time
 	last_update_text.text = last_update_time
-	
+
 	match publicity:
 		"Private":
 			publicity_options.select(0)
