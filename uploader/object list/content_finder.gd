@@ -10,7 +10,7 @@ const OBJECT_LISTING: PackedScene = preload(
 @export var page_selector: EditorPageSelector
 
 var selected_type: int = 0
-var tree:SceneTree
+var tree: SceneTree
 
 
 func _ready() -> void:
@@ -21,7 +21,7 @@ func _ready() -> void:
 func on_target_type_changed(selected_type: int) -> void:
 	if !tree:
 		return
-	
+
 	inspector.hide_self()
 
 	for child in object_list.get_children():

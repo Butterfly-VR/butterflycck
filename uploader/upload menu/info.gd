@@ -54,13 +54,13 @@ func _on_image_upload_start() -> void:
 
 
 func _on_image_selected(path: String) -> void:
-	var png_signature:PackedByteArray = "89504E470D0A1A0A".hex_decode()
-	var jpg_signature:PackedByteArray = "FFD8FF".hex_decode()
-	var webp_signature:PackedByteArray = "52494646".hex_decode()
-	
+	var png_signature: PackedByteArray = "89504E470D0A1A0A".hex_decode()
+	var jpg_signature: PackedByteArray = "FFD8FF".hex_decode()
+	var webp_signature: PackedByteArray = "52494646".hex_decode()
+
 	var new_image: Image = Image.new()
 	var buffer: PackedByteArray = FileAccess.get_file_as_bytes(path)
-	
+
 	if buffer.slice(0, png_signature.size()) == png_signature:
 		if new_image.load_png_from_buffer(buffer) == OK:
 			image_bytes = buffer

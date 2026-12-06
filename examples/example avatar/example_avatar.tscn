@@ -1,4 +1,4 @@
-[gd_scene format=4 uid="uid://dmme4whb41ehg"]
+[gd_scene format=4 uid="uid://c8cn12ob3ac0v"]
 
 [ext_resource type="Script" uid="uid://cnm8cb25ssfk1" path="res://addons/butterflycck/toolkit/nodes/avatar_root.gd" id="1_arine"]
 [ext_resource type="Script" uid="uid://do5fku28l3mqa" path="res://addons/butterflycck/toolkit/nodes/markers/ik_controller.gd" id="2_dvswr"]

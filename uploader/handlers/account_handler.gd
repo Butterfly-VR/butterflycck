@@ -21,7 +21,7 @@ var token_renewable: bool = false
 var user_id: UUID = UUID.new()
 var renew_timer: Timer = Timer.new()
 var token_checkable: bool = false
-var tree:SceneTree
+var tree: SceneTree
 
 @export var api_handler: EditorAPIHandler
 @export var persistance_handler: EditorPersistanceHandler
