@@ -5,7 +5,7 @@ TODO. visit the [docs](https://github.com/Butterfly-VR/butterflycck/wiki) for mo
 
 ## install instructions
 1. Download the CCK (source code) from the current release
-2. Download and open the [godot editor](https://godotengine.org/) (4.7.1)
+2. Download and open the [godot editor](https://godotengine.org/) (4.8)
 3. create a new project using the forward+ renderer
 4. add the cck to the project under res://addons/butterflycck
 ## docs
