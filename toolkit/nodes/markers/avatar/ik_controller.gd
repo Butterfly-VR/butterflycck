@@ -1,5 +1,5 @@
 @tool
-extends CCKMarker
+extends AvatarOnlyMarker
 ## Provides IK targets from a [Skeleton3D]'s bones for avatars.
 ##
 ## When attached to a [Skeleton3D] on an avatar, this marker configures
