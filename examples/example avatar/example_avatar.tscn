@@ -1,8 +1,8 @@
 [gd_scene format=4 uid="uid://c8cn12ob3ac0v"]
 
 [ext_resource type="Script" uid="uid://cnm8cb25ssfk1" path="res://addons/butterflycck/toolkit/nodes/avatar_root.gd" id="1_arine"]
-[ext_resource type="Script" uid="uid://do5fku28l3mqa" path="res://addons/butterflycck/toolkit/nodes/markers/ik_controller.gd" id="2_dvswr"]
-[ext_resource type="Script" uid="uid://cl6wcy3i3yaqj" path="res://addons/butterflycck/toolkit/nodes/markers/avatar_collider_config.gd" id="4_w0dri"]
+[ext_resource type="Script" uid="uid://do5fku28l3mqa" path="res://addons/butterflycck/toolkit/nodes/markers/avatar/ik_controller.gd" id="2_dvswr"]
+[ext_resource type="Script" uid="uid://cl6wcy3i3yaqj" path="res://addons/butterflycck/toolkit/nodes/markers/avatar/avatar_collider_config.gd" id="4_w0dri"]
 [ext_resource type="Script" uid="uid://mataiyg4vmx0" path="res://addons/butterflycck/toolkit/nodes/markers/actions/transition_action.gd" id="6_6trkg"]
 [ext_resource type="Script" uid="uid://ba21u52cu32lp" path="res://addons/butterflycck/toolkit/nodes/markers/actions/parameter_action.gd" id="7_o56te"]
 [ext_resource type="Script" uid="uid://bciet0e1a4vdo" path="res://addons/butterflycck/toolkit/nodes/markers/triggers/player_velocity_trigger.gd" id="8_p0iem"]

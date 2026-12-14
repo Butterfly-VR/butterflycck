@@ -1,5 +1,5 @@
 @tool
-extends CCKMarker
+extends AvatarOnlyMarker
 ## This marker tells the client how large the avatar's [CapsuleShape3D]-based
 ## collider should be.
 ##

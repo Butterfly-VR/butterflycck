@@ -1,5 +1,5 @@
 @tool
-extends CCKMarker
+extends WorldOnlyMarker
 ## Determines where players spawn in a world.
 ##
 ## The parent of this marker is the position and rotation a player will
