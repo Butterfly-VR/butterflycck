@@ -84,7 +84,7 @@ func get_uploader_warnings() -> Array[BaseRoot.Warning]:
 					hitbox,
 					true,
 					func():
-						hitbox.collision_layer = hitbox.collision_layer | 2
+						hitbox.collision_layer = hitbox.collision_layer & 2
 						return true,
 				)
 			)
