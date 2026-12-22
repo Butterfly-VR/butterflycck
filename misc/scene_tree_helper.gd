@@ -3,22 +3,21 @@ class_name EditorSceneTreeHelper
 
 
 class NodeStackItem:
-	var node: Node
-	var current_index: int = 0
+	var node:Node
+	var children: Array[Node] 
 
 
 	func get_next_child() -> NodeStackItem:
-		if !node:
-			return null
-		if node.get_children().size() > current_index:
-			var child = node.get_child(current_index)
-			current_index += 1
+		if !children.is_empty():
+			var child = children.pop_back()
 			return NodeStackItem.new(child)
 		return null
 
 
 	func _init(node: Node) -> void:
 		self.node = node
+		if node:
+			children = node.get_children()
 
 
 # callable should return a boolean
