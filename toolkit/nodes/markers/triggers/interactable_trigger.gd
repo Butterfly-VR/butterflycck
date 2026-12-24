@@ -96,4 +96,4 @@ func get_trigger_name() -> String:
 	return "InteractableTrigger_%s" % name
 
 func get_trigger_version_string() -> String:
-	return "2"
+	return "1"
