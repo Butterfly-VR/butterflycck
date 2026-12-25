@@ -30,7 +30,7 @@ func prep_for_upload() -> bool:
 	var parent:Node = get_parent()
 	parent.remove_child(self)
 	parent.set_meta(
-		"RigidBodyNetworkerMarker",
+		"RigidBodyNetworkerMarker_%s" % name,
 		{ "version": get_marker_version_string(), "target": parent.get_path_to(target) },
 	)
 

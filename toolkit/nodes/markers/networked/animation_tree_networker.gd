@@ -28,7 +28,7 @@ func get_uploader_warnings() -> Array[BaseRoot.Warning]:
 
 func prep_for_upload() -> bool:
 	get_parent().set_meta(
-		"AnimationTreeNetworkerMarker",
+		"AnimationTreeNetworkerMarker_%s" % name,
 		{ "version": get_marker_version_string(), "target": get_parent().get_path_to(target) },
 	)
 
