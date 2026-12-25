@@ -81,7 +81,7 @@ func get_trigger_info() -> Dictionary[String, Variant]:
 	var values: Dictionary[String, Variant] = { }
 	var parent: Node = get_parent()
 
-	values["version"] = get_marker_version_string()
+	values["version"] = get_trigger_version_string()
 
 	values["hitbox"] = parent.get_path_to(hitbox)
 	values["max_click_distance"] = max_click_distance
@@ -96,4 +96,4 @@ func get_trigger_name() -> String:
 	return "InteractableTrigger_%s" % name
 
 func get_trigger_version_string() -> String:
-	return "2"
+	return "1"

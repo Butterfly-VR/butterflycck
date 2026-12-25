@@ -6,6 +6,7 @@
 [ext_resource type="Script" uid="uid://mataiyg4vmx0" path="res://addons/butterflycck/toolkit/nodes/markers/actions/transition_action.gd" id="6_6trkg"]
 [ext_resource type="Script" uid="uid://ba21u52cu32lp" path="res://addons/butterflycck/toolkit/nodes/markers/actions/parameter_action.gd" id="7_o56te"]
 [ext_resource type="Script" uid="uid://bciet0e1a4vdo" path="res://addons/butterflycck/toolkit/nodes/markers/triggers/player_velocity_trigger.gd" id="8_p0iem"]
+[ext_resource type="Script" uid="uid://ctvllvynyc7ee" path="res://addons/butterflycck/toolkit/nodes/markers/networked/animation_tree_networker.gd" id="9_idnqq"]
 [ext_resource type="Script" uid="uid://bhl1pfuol6l8n" path="res://addons/butterflycck/toolkit/nodes/markers/triggers/player_jump_trigger.gd" id="9_q4o3u"]
 [ext_resource type="Script" uid="uid://bc2udl57df16f" path="res://addons/butterflycck/toolkit/nodes/markers/triggers/player_land_trigger.gd" id="10_2da12"]
 
@@ -18640,3 +18641,8 @@ target = NodePath("../AnimationTree")
 state_machine = "ROOT"
 target_node = "Jump_Land"
 metadata/_custom_type_script = "uid://mataiyg4vmx0"
+
+[node name="AnimationTreeNetworker" type="Node" parent="UAL1_Standard" unique_id=1072765307 node_paths=PackedStringArray("target")]
+script = ExtResource("9_idnqq")
+target = NodePath("../AnimationTree")
+metadata/_custom_type_script = "uid://ctvllvynyc7ee"

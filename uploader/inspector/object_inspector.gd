@@ -53,7 +53,7 @@ func object_selected(original_root: BaseRoot, original_file_path: String) -> voi
 
 	warnings.sort_custom(
 		func(a: BaseRoot.Warning, b: BaseRoot.Warning) -> bool:
-			return a.level < b.level,
+			return a.level > b.level,
 	)
 
 	upload_button.disabled = false
